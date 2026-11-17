@@ -34,3 +34,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Brand Assets And SEO
+
+<!-- Added 2026-11-15: Brand asset mapping and production URLs for social metadata. -->
+Optimized copies of the supplied artwork live in `public/images/brand/`: horizontal logo for the header, vertical logo for the footer, icon for brand marks, and a 1200 x 630 social cover. Original uploads remain unchanged. App Router serves the favicon, 512px icon, and 180px Apple touch icon from `src/app/`.
+
+Set `SITE_URL` to the full public origin in `.env.local` or your deployment environment before building, so Open Graph and Twitter image URLs use your real domain. If unset, metadata uses `VERCEL_PROJECT_PRODUCTION_URL` on Vercel and `http://localhost:3000` locally.

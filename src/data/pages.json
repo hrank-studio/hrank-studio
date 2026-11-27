@@ -1,0 +1,84 @@
+{
+  "navigation": [
+    { "href": "/", "label": "Trang chủ" },
+    { "href": "/dich-vu", "label": "Dịch vụ" },
+    { "href": "/bang-gia", "label": "Bảng giá" },
+    { "href": "/ve-hrank", "label": "Về HRank" },
+    { "href": "/lien-he", "label": "Liên hệ" }
+  ],
+  "pages": {
+    "home": { "path": "/", "label": "Trang chủ", "title": "SEO Google Maps, Website & Nội dung AI", "description": "HRank Studio đồng hành cùng doanh nghiệp địa phương qua SEO Google Maps, thiết kế website và nội dung AI. Khám phá dịch vụ, quy trình và bảng giá rõ ràng." },
+    "services": { "path": "/dich-vu", "label": "Dịch vụ", "title": "Dịch vụ SEO Google Maps, Website & AI", "description": "Khám phá ba giải pháp của HRank Studio: tối ưu Google Maps, thiết kế website và AI hỗ trợ nội dung. Chọn hướng đi phù hợp với doanh nghiệp của bạn." },
+    "pricing": { "path": "/bang-gia", "label": "Bảng giá", "title": "Bảng giá SEO Google Maps & Website", "description": "So sánh gói Khởi đầu, Tăng trưởng và Bứt phá của HRank Studio. Xem phí triển khai, phí duy trì, quyền lợi và điều kiện trước khi lựa chọn." },
+    "about": { "path": "/ve-hrank", "label": "Về HRank", "title": "Về HRank Studio & Cách chúng tôi làm việc", "description": "Tìm hiểu định hướng HRank Studio: giúp doanh nghiệp địa phương hiện diện rõ ràng hơn trên Google Maps, website và nội dung, với quy trình minh bạch." },
+    "contact": { "path": "/lien-he", "label": "Liên hệ", "title": "Liên hệ tư vấn SEO Google Maps & Website", "description": "Trao đổi trực tiếp với HRank Studio qua Zalo hoặc số 0795.166.009. Chuẩn bị nhu cầu, link Google Maps hoặc website để bắt đầu tư vấn đúng trọng tâm." }
+  },
+  "home": {
+    "eyebrow": "Hiện diện để được chọn",
+    "title": "HRank Studio",
+    "headline": "Khách đang tìm.\nĐừng để họ bỏ lỡ bạn.",
+    "description": "SEO Google Maps, website và nội dung. Kết nối những gì doanh nghiệp làm tốt với những người đang cần.",
+    "cta": "Khám phá dịch vụ",
+    "secondary": "Trao đổi cùng HRank",
+    "intro": "Một hành trình.\nBa điểm chạm.",
+    "introDescription": "Được tìm thấy, được tin tưởng, rồi được lựa chọn. Bắt đầu từ điểm chạm mà doanh nghiệp của bạn đang cần nhất."
+  },
+  "serviceDetails": [
+    {
+      "id": "local-seo", "slug": "seo-google-maps", "title": "SEO Google Maps", "shortTitle": "Để khách gần bạn tìm thấy bạn.", "subtitle": "Hiện diện địa phương", "theme": "green", "image": "/images/restaurant.jpg", "alt": "Không gian nhà hàng với bàn ghế gỗ và ánh sáng tự nhiên, ảnh minh họa doanh nghiệp địa phương",
+      "description": "Tối ưu hồ sơ doanh nghiệp, thông tin địa điểm và nội dung trên Google Maps để khách hàng hiểu rõ bạn cung cấp gì, ở đâu và liên hệ thế nào.",
+      "seoDescription": "Dịch vụ SEO Google Maps của HRank Studio: rà soát hồ sơ doanh nghiệp, thông tin địa điểm, từ khóa và nội dung địa phương. Tìm hiểu phạm vi và cách triển khai.",
+      "problem": "Có mặt trên bản đồ chưa có nghĩa là đã được chú ý.", "story": "Khách có thể tìm một quán ăn gần đây, một spa trong khu vực hoặc khách sạn cho chuyến đi. Một hồ sơ rõ ràng, nhất quán và được chăm sóc giúp họ có thêm cơ sở để quyết định liên hệ.",
+      "audience": "Nhà hàng, khách sạn, spa và đơn vị có địa điểm phục vụ khách trực tiếp.",
+      "deliverables": [
+        { "title": "Rà soát hồ sơ hiện tại", "text": "Kiểm tra tên doanh nghiệp, danh mục, thông tin liên hệ, địa điểm và các nội dung đang hiển thị." },
+        { "title": "Thống nhất từ khóa & khu vực", "text": "Gửi danh sách đề xuất và xác nhận phạm vi triển khai theo gói trước khi bắt đầu." },
+        { "title": "Chăm sóc nội dung địa phương", "text": "Tối ưu thông tin, cập nhật bài đăng và hỗ trợ phản hồi review theo phạm vi đã thống nhất." },
+        { "title": "Theo dõi & trao đổi kết quả", "text": "Thống nhất vị trí đo, cách theo dõi và điều kiện tính phí để cùng đánh giá tiến độ." }
+      ],
+      "note": "Vị trí hiển thị phụ thuộc mức độ liên quan, khoảng cách và mức độ nổi bật. Không cam kết thứ hạng hoặc thời gian cố định; khu vực đo và tiêu chí nghiệm thu cần được thống nhất trước."
+    },
+    {
+      "id": "website", "slug": "thiet-ke-website", "title": "Website & Landing page", "shortTitle": "Biến lượt xem thành cuộc trò chuyện.", "subtitle": "Nền tảng thương hiệu", "theme": "gold", "image": "/images/digital.jpg", "alt": "Máy tính và không gian làm việc kỹ thuật số, ảnh minh họa dịch vụ website",
+      "description": "Một website nói đúng điều khách muốn biết: bạn là ai, dịch vụ phù hợp thế nào và bước tiếp theo để kết nối. Rõ ràng từ nội dung đến thao tác trên điện thoại.",
+      "seoDescription": "Thiết kế website và landing page cùng HRank Studio. Tìm hiểu cấu trúc nội dung, giao diện responsive, SEO kỹ thuật và các hạng mục cần thống nhất khi bàn giao.",
+      "problem": "Khách đã ghé website. Điều gì khiến họ ở lại?", "story": "Thông tin rời rạc hoặc lời mời liên hệ khó tìm dễ làm một cơ hội dừng lại. Website cần dẫn dắt từ nhu cầu đến giải pháp, với nội dung có thứ tự và thao tác thuận tiện trên mọi màn hình.",
+      "audience": "Doanh nghiệp cần một trang giới thiệu tập trung hoặc một website nhiều trang để phát triển nội dung.",
+      "deliverables": [
+        { "title": "Cấu trúc theo nhu cầu thực", "text": "Chọn landing page hoặc website nhiều trang theo dịch vụ, nội dung và hành trình liên hệ." },
+        { "title": "Giao diện cho mọi màn hình", "text": "Phân cấp thông tin, ảnh và nút hành động phù hợp trên điện thoại, tablet và desktop." },
+        { "title": "Nền tảng SEO kỹ thuật", "text": "Triển khai title, description, canonical, sitemap và cấu trúc nội dung phù hợp với các trang public." },
+        { "title": "Thống nhất việc bàn giao", "text": "Làm rõ số trang, nội dung, tên miền, hosting, quyền quản trị và phạm vi hỗ trợ trong đề xuất." }
+      ],
+      "note": "Domain và hosting miễn phí năm đầu theo gói hiện có. Chi phí gia hạn và SEO website bổ sung được công khai tại bảng giá; nội dung và quyền bàn giao xác nhận trong phạm vi công việc."
+    },
+    {
+      "id": "ai", "slug": "ai-noi-dung", "title": "AI & Nội dung", "shortTitle": "Bớt việc lặp lại. Thêm thời gian cho khách.", "subtitle": "Vận hành nội dung", "theme": "blue", "image": "/images/studio.jpg", "alt": "Bàn làm việc sáng với máy tính và cây xanh, ảnh minh họa vận hành nội dung",
+      "description": "Duy trì nhịp nội dung và hỗ trợ phản hồi review với AI. Công nghệ hỗ trợ công việc lặp lại, còn thông tin, ngữ điệu và quyết định vẫn cần người hiểu doanh nghiệp.",
+      "seoDescription": "AI hỗ trợ nội dung và phản hồi review cho doanh nghiệp địa phương cùng HRank Studio. Tìm hiểu phạm vi, quy trình kiểm tra và nhịp nội dung theo từng gói.",
+      "problem": "Kênh cần được chăm đều, nhưng bạn còn cả một doanh nghiệp để vận hành.", "story": "Một câu trả lời đúng lúc hay một bài đăng rõ thông tin đều là những điểm chạm nhỏ. Xây dựng nhịp làm việc phù hợp giúp doanh nghiệp giữ tiếng nói nhất quán mà không biến nội dung thành những bài viết giống nhau.",
+      "audience": "Doanh nghiệp muốn chăm sóc kênh đều đặn, kết hợp công cụ AI với việc kiểm tra nội dung thực tế.",
+      "deliverables": [
+        { "title": "Xác định giọng thương hiệu", "text": "Thống nhất thông tin, ngôn từ và các chủ đề doanh nghiệp muốn chia sẻ." },
+        { "title": "Lên nhịp nội dung theo gói", "text": "Xác nhận nền tảng, tần suất bài đăng và quy trình duyệt trước khi triển khai." },
+        { "title": "Hỗ trợ phản hồi review", "text": "Xác định cách AI tham gia trả lời, trường hợp cần kiểm tra và những phản hồi cần người phụ trách xử lý." },
+        { "title": "Kiểm tra trước khi mở rộng", "text": "Đối chiếu nội dung với thông tin thật; tránh bịa trải nghiệm, đánh giá, số liệu hoặc cam kết dịch vụ." }
+      ],
+      "note": "AI là công cụ hỗ trợ, không thay thế kiểm tra thông tin và trách nhiệm với khách hàng. Tần suất và nền tảng đăng bài được thống nhất theo gói, không đồng nghĩa cam kết traffic hoặc thứ hạng."
+    }
+  ],
+  "about": {
+    "title": "Về HRank Studio", "headline": "Đội ngũ nhỏ.\nGiá trị thực.", "description": "Chúng tôi tập trung vào những điểm chạm gần với công việc kinh doanh: một lần được tìm thấy trên Google Maps, một website dễ hiểu, một nội dung hữu ích.",
+    "story": "Không phải doanh nghiệp nào cũng cần bắt đầu với mọi kênh. HRank chọn cách xem hiện trạng trước, xác định điều đang thiếu và cùng bạn ưu tiên công việc có ý nghĩa với giai đoạn hiện tại.",
+    "principles": [
+      { "title": "Rõ trước khi làm", "text": "Trao đổi mục tiêu, phạm vi, chi phí và điều kiện đánh giá trước khi triển khai." },
+      { "title": "Đúng với doanh nghiệp", "text": "Nội dung, từ khóa và cách liên hệ phải phản ánh đúng dịch vụ và khách hàng bạn thực sự phục vụ." },
+      { "title": "Công nghệ có mục đích", "text": "Dùng website và AI để giảm việc lặp lại, không tạo thêm một hệ thống khó sử dụng." }
+    ]
+  },
+  "contact": {
+    "title": "Cùng bắt đầu một cuộc trò chuyện.", "description": "Chưa cần chọn gói ngay. Gửi link Google Maps hoặc website và chia sẻ điều bạn muốn cải thiện.",
+    "checklist": ["Tên doanh nghiệp và lĩnh vực hoạt động", "Link Google Maps hoặc website hiện có", "Điều bạn muốn cải thiện trước tiên"],
+    "briefNotice": "Thông tin chỉ được dùng để tạo nội dung tư vấn trên trình duyệt này, chưa được gửi hay lưu lên máy chủ."
+  }
+}

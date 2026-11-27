@@ -1,6 +1,9 @@
 import Studio from "@/components/studio";
-import content from "@/data/studio.json";
+import pages from "@/data/pages.json";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata(pages.pages.home);
 
 export default function Home() {
-  return <Studio content={content} />;
+  return <Studio />;
 }

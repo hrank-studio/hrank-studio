@@ -25,7 +25,7 @@ export function Faq({ limit }: { limit?: number }) {
 }
 export function ServiceCards() {
   return <div className="service-grid">{pages.serviceDetails.map((service, index) => <article className={`service-card theme-${service.theme}`} key={service.slug} data-reveal data-delay={index * 55}>
-    <Link href={`/dich-vu/${service.slug}`} className="service-image-link" tabIndex={-1} aria-hidden="true"><Image src={service.image} alt={service.alt} fill sizes="(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 33vw" /></Link>
+    <span className="service-card-index" aria-hidden="true">0{index + 1}</span><Link href={`/dich-vu/${service.slug}`} className="service-image-link" tabIndex={-1} aria-hidden="true"><Image src={service.image} alt={service.alt} fill sizes="(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 33vw" /></Link>
     <div className="service-card-copy"><span className="service-kicker">{service.subtitle}</span><h3><Link href={`/dich-vu/${service.slug}`}>{service.title}</Link></h3><p>{service.shortTitle}</p><ArrowLink href={`/dich-vu/${service.slug}`}>Khám phá dịch vụ<span className="sr-only"> {service.title}</span></ArrowLink></div>
   </article>)}</div>;
 }
@@ -41,6 +41,7 @@ export function SectionSignal({ variant = "orbit" }: { variant?: "orbit" | "circ
   };
   return <svg className={`section-signal signal-${variant}`} viewBox="0 0 640 400" fill="none" aria-hidden="true" focusable="false" data-motion>
     <circle className="signal-halo" cx="360" cy="200" r="110" fill="currentColor" />
+    <g className="signal-platform" stroke="currentColor" strokeWidth="1"><path d="m145 225 210-95 210 95-210 95Z" /><path d="m145 195 210-95 210 95-210 95Z" /><path d="m145 165 210-95 210 95-210 95Z" /><path d="M145 165v60m210 35v60m210-155v60" strokeDasharray="3 5" /></g>
     <g className="signal-orbits" stroke="currentColor" strokeWidth=".8"><ellipse cx="360" cy="200" rx="210" ry="105" transform="rotate(-25 360 200)" /><ellipse cx="360" cy="200" rx="150" ry="150" /><path d="M100 200h490M360 30v340" strokeDasharray="2 9" /></g>
     <path className="signal-route" d={routes[variant]} stroke="currentColor" strokeWidth="1.3" />
     <path className="tech-trace signal-route-active" pathLength="1" d={routes[variant]} stroke="currentColor" strokeWidth="1.8" />

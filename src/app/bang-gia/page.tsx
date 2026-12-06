@@ -2,7 +2,7 @@ import Link from "next/link";
 import content from "@/data/studio.json";
 import pages from "@/data/pages.json";
 import { pageMetadata } from "@/lib/seo";
-import { Breadcrumbs, ContactBand, Faq, PageSeo } from "@/components/page-parts";
+import { Breadcrumbs, ContactBand, Faq, PageSeo, SectionSignal } from "@/components/page-parts";
 import Icon from "@/components/icon";
 
 export const metadata = pageMetadata(pages.pages.pricing);
@@ -19,7 +19,7 @@ const comparison = [
 export default function PricingPage() {
   return <>
     <PageSeo {...pages.pages.pricing} title="Bảng giá" />
-    <section className="container pricing-intro"><Breadcrumbs items={[{ label: "Bảng giá", href: "/bang-gia" }]} /><div className="pricing-intro-inner" data-reveal><p className="eyebrow">Một khoản đầu tư, một phạm vi rõ ràng</p><h1>Bảng giá dịch vụ.</h1><p className="lead">Bắt đầu vừa sức.<br />Phát triển đúng lúc.</p><p className="muted">Phí triển khai và duy trì được tách riêng.<br />Chọn theo nhu cầu, không theo lời hứa thứ hạng.</p></div></section>
+    <section className="container pricing-intro"><Breadcrumbs items={[{ label: "Bảng giá", href: "/bang-gia" }]} /><div className="pricing-intro-inner" data-reveal><p className="eyebrow">Một khoản đầu tư, một phạm vi rõ ràng</p><h1>Bảng giá dịch vụ.</h1><p className="lead">Bắt đầu vừa sức.<br />Phát triển đúng lúc.</p><p className="muted">Phí triển khai và duy trì được tách riêng.<br />Chọn theo nhu cầu, không theo lời hứa thứ hạng.</p></div><SectionSignal variant="orbit" /></section>
     <section className="container pricing-section" id="pricing" aria-label="Các gói dịch vụ"><div className="pricing-grid">{content.plans.map((plan, index) => <article id={plan.id} className={`price-card ${plan.featured ? "featured" : ""}`} key={plan.id} data-reveal data-delay={index * 55}>
       <div className="plan-top"><Icon name={plan.featured ? "layers" : plan.id === "starter" ? "leaf" : "spark"} size={25} />{plan.featured && <span>HRank đề xuất</span>}</div><h2>{plan.name}</h2><p className="plan-subtitle">{plan.subtitle}</p><p className="plan-price">{money(plan.price)}<small>đ</small></p><p className="setup-label">Triển khai ban đầu</p><p className="maintenance">Duy trì <strong>{money(plan.maintenance)}đ</strong> / tháng</p><Link href="/lien-he#brief" className={`button ${plan.featured ? "button-gold" : "button-outline"}`} aria-label={`Tư vấn gói ${plan.name}`}>Tư vấn gói này<Icon name="arrow" size={18} /></Link><ul className="plan-features">{plan.features.map((feature) => <li key={feature}><Icon name="check" size={16} /><span>{feature}</span></li>)}</ul><p className="plan-note">{plan.note}</p>
     </article>)}</div><p className="pricing-caption">2 / 4 / 8 là số từ khóa triển khai, không phải vị trí xếp hạng.</p></section>

@@ -50,8 +50,7 @@
       { "name": "Nhà hàng & café", "tag": "TỪ TÌM KIẾM ĐẾN GHÉ THĂM", "src": "/images/restaurant.jpg", "alt": "Không gian nhà hàng với nội thất ấm cúng" },
       { "name": "Spa & Wellness", "tag": "TỪ ĐIỂM CHẠM ĐẾN NIỀM TIN", "src": "/images/spa.jpg", "alt": "Khăn spa, sản phẩm chăm sóc da, nến và hoa trên nền màu be" },
       { "name": "Khách sạn & du lịch", "tag": "TỪ KHÁM PHÁ ĐẾN LỰA CHỌN", "src": "/images/hotel.jpg", "alt": "Khu nghỉ dưỡng với hồ bơi và cây nhiệt đới" }
-    ],
-    "credit": "Ảnh minh họa: Unsplash. Không phải hình ảnh dự án khách hàng."
+    ]
   },
   "headerOffer": {
     "_comment": "Thêm ngày 2026-11-15: tầng offer dùng gói Khởi đầu hiện có, lấy giá từ plans; không tạo giảm giá hoặc cam kết mới.",

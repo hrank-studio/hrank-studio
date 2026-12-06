@@ -25,7 +25,7 @@
   },
   "serviceDetails": [
     {
-      "id": "local-seo", "slug": "seo-google-maps", "title": "SEO Google Maps", "shortTitle": "Để khách gần bạn tìm thấy bạn.", "subtitle": "Hiện diện địa phương", "theme": "green", "image": "/images/restaurant.jpg", "alt": "Không gian nhà hàng với bàn ghế gỗ và ánh sáng tự nhiên, ảnh minh họa doanh nghiệp địa phương",
+      "id": "local-seo", "slug": "seo-google-maps", "title": "SEO Google Maps", "shortTitle": "Để khách gần bạn tìm thấy bạn.", "subtitle": "Hiện diện địa phương", "theme": "green", "image": "/images/restaurant.jpg", "alt": "Không gian nhà hàng với bàn ghế gỗ và ánh sáng tự nhiên",
       "description": "Tối ưu hồ sơ doanh nghiệp, thông tin địa điểm và nội dung trên Google Maps để khách hàng hiểu rõ bạn cung cấp gì, ở đâu và liên hệ thế nào.",
       "seoDescription": "Dịch vụ SEO Google Maps của HRank Studio: rà soát hồ sơ doanh nghiệp, thông tin địa điểm, từ khóa và nội dung địa phương. Tìm hiểu phạm vi và cách triển khai.",
       "problem": "Có mặt trên bản đồ chưa có nghĩa là đã được chú ý.", "story": "Khách có thể tìm một quán ăn gần đây, một spa trong khu vực hoặc khách sạn cho chuyến đi. Một hồ sơ rõ ràng, nhất quán và được chăm sóc giúp họ có thêm cơ sở để quyết định liên hệ.",
@@ -39,7 +39,7 @@
       "note": "Vị trí hiển thị phụ thuộc mức độ liên quan, khoảng cách và mức độ nổi bật. Không cam kết thứ hạng hoặc thời gian cố định; khu vực đo và tiêu chí nghiệm thu cần được thống nhất trước."
     },
     {
-      "id": "website", "slug": "thiet-ke-website", "title": "Website & Landing page", "shortTitle": "Biến lượt xem thành cuộc trò chuyện.", "subtitle": "Nền tảng thương hiệu", "theme": "gold", "image": "/images/digital.jpg", "alt": "Máy tính và không gian làm việc kỹ thuật số, ảnh minh họa dịch vụ website",
+      "id": "website", "slug": "thiet-ke-website", "title": "Website & Landing page", "shortTitle": "Biến lượt xem thành cuộc trò chuyện.", "subtitle": "Nền tảng thương hiệu", "theme": "gold", "image": "/images/digital.jpg", "alt": "Máy tính và không gian làm việc kỹ thuật số",
       "description": "Một website nói đúng điều khách muốn biết: bạn là ai, dịch vụ phù hợp thế nào và bước tiếp theo để kết nối. Rõ ràng từ nội dung đến thao tác trên điện thoại.",
       "seoDescription": "Thiết kế website và landing page cùng HRank Studio. Tìm hiểu cấu trúc nội dung, giao diện responsive, SEO kỹ thuật và các hạng mục cần thống nhất khi bàn giao.",
       "problem": "Khách đã ghé website. Điều gì khiến họ ở lại?", "story": "Thông tin rời rạc hoặc lời mời liên hệ khó tìm dễ làm một cơ hội dừng lại. Website cần dẫn dắt từ nhu cầu đến giải pháp, với nội dung có thứ tự và thao tác thuận tiện trên mọi màn hình.",
@@ -53,7 +53,7 @@
       "note": "Domain và hosting miễn phí năm đầu theo gói hiện có. Chi phí gia hạn và SEO website bổ sung được công khai tại bảng giá; nội dung và quyền bàn giao xác nhận trong phạm vi công việc."
     },
     {
-      "id": "ai", "slug": "ai-noi-dung", "title": "AI & Nội dung", "shortTitle": "Bớt việc lặp lại. Thêm thời gian cho khách.", "subtitle": "Vận hành nội dung", "theme": "blue", "image": "/images/studio.jpg", "alt": "Bàn làm việc sáng với máy tính và cây xanh, ảnh minh họa vận hành nội dung",
+      "id": "ai", "slug": "ai-noi-dung", "title": "AI & Nội dung", "shortTitle": "Bớt việc lặp lại. Thêm thời gian cho khách.", "subtitle": "Vận hành nội dung", "theme": "blue", "image": "/images/studio.jpg", "alt": "Bàn làm việc sáng với máy tính và cây xanh",
       "description": "Duy trì nhịp nội dung và hỗ trợ phản hồi review với AI. Công nghệ hỗ trợ công việc lặp lại, còn thông tin, ngữ điệu và quyết định vẫn cần người hiểu doanh nghiệp.",
       "seoDescription": "AI hỗ trợ nội dung và phản hồi review cho doanh nghiệp địa phương cùng HRank Studio. Tìm hiểu phạm vi, quy trình kiểm tra và nhịp nội dung theo từng gói.",
       "problem": "Kênh cần được chăm đều, nhưng bạn còn cả một doanh nghiệp để vận hành.", "story": "Một câu trả lời đúng lúc hay một bài đăng rõ thông tin đều là những điểm chạm nhỏ. Xây dựng nhịp làm việc phù hợp giúp doanh nghiệp giữ tiếng nói nhất quán mà không biến nội dung thành những bài viết giống nhau.",
